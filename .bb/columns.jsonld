@@ -1,0 +1,72 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "record_id",
+      "description": "Unique record identifier from source",
+      "dataType": "string"
+    },
+    {
+      "name": "compound_name",
+      "description": "Common name of the compound",
+      "dataType": "string"
+    },
+    {
+      "name": "iupac_name",
+      "description": "IUPAC name of the compound",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "pubchem_cid",
+      "@type": "cheminf:CHEMINF_000140",
+      "description": "PubChem Compound ID",
+      "dataType": "string"
+    },
+    {
+      "name": "log_bb",
+      "description": "Logarithm of the ratio of concentration in brain to blood (logBB)",
+      "dataType": "float"
+    },
+    {
+      "name": "bbb_permeability",
+      "description": "Blood-brain barrier permeability classification (BBB+ or BBB-)",
+      "dataType": "string"
+    },
+    {
+      "name": "inchi",
+      "@type": "cheminf:CHEMINF_000113",
+      "description": "InChI string",
+      "dataType": "string"
+    },
+    {
+      "name": "threshold",
+      "description": "Threshold criteria used for classification",
+      "dataType": "string"
+    },
+    {
+      "name": "reference",
+      "description": "Reference source IDs",
+      "dataType": "string"
+    },
+    {
+      "name": "group",
+      "description": "Group assignment (e.g. A, B, etc.)",
+      "dataType": "string"
+    },
+    {
+      "name": "comments",
+      "description": "Additional comments or notes",
+      "dataType": "string"
+    }
+  ]
+}

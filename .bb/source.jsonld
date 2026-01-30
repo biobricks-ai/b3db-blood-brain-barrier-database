@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "B3DB Classification TSV",
+  "url": "https://raw.githubusercontent.com/theochem/B3DB/main/B3DB/B3DB_classification.tsv",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "https://github.com/theochem/B3DB",
+  "license": "https://opensource.org/licenses/MIT",
+  "citation": "Meng, F., Xi, Y., Huang, J., Ayers, P. W. (2021). B3DB: A curated benchmark dataset for blood-brain barrier permeability prediction. Scientific Data."
+}
